@@ -1,0 +1,37 @@
+Graph: NY
+Nodes: 264346
+Edges: 733846
+Cores used: 8
+Delta: 390.84
+
+Dijkstra run times (ms):
+  run 1: 68
+  run 2: 37
+  run 3: 45
+  run 4: 36
+  run 5: 37
+  average: 44
+
+Delta-Stepping run times (ms):
+  run 1: 126
+  run 2: 98
+  run 3: 91
+  run 4: 91
+  run 5: 100
+  average: 101
+
+Parallel Dijkstra (Crauser) run times (ms):
+  run 1: 181
+  run 2: 147
+  run 3: 138
+  run 4: 145
+  run 5: 136
+  average: 149
+
+Summary:
+  Dijkstra avg:           44 ms
+  Delta-Stepping avg:     101 ms  (0.44x speedup)
+  Parallel Dijkstra avg:  149 ms  (0.30x speedup)
+
+Delta-Stepping match:    true
+Parallel Dijkstra match: true

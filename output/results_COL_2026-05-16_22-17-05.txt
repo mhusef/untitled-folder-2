@@ -1,0 +1,38 @@
+Graph: COL
+Nodes: 435,666
+Edges: 1,057,066
+Delta: 1057.33
+Cores used: 8
+Source node: 0
+
+Dijkstra run times (ms):
+  run 1: 217.70
+  run 2: 219.03
+  run 3: 224.86
+  run 4: 224.00
+  run 5: 230.92
+  average: 223.30
+
+Delta-Stepping run times (ms):
+  run 1: 3970.42
+  run 2: 3807.31
+  run 3: 3906.08
+  run 4: 3784.11
+  run 5: 3760.99
+  average: 3845.78
+
+Parallel Dijkstra (Crauser) run times (ms):
+  run 1: 536.27
+  run 2: 501.22
+  run 3: 507.75
+  run 4: 509.23
+  run 5: 509.17
+  average: 512.73
+
+Summary:
+  Dijkstra avg:          223 ms
+  Delta-Stepping avg:    3846 ms  (0.06x speedup)
+  Parallel Dijkstra avg: 513 ms  (0.44x speedup)
+
+Delta-Stepping match:    True
+Parallel Dijkstra match: True
